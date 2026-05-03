@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+.DS_Store
+*.log
+npm-debug.log*
+.vscode/
+.idea/
+*.swp
+*.swo
+career-copilot/frontend/node_modules/
+career-copilot/backend/node_modules/
+career-copilot/backend/dist/
+career-copilot/frontend/dist/
+package-lock.json
